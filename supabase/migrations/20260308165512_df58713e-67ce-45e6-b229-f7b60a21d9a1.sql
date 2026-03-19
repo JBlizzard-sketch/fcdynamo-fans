@@ -1,0 +1,60 @@
+
+-- SEED TICKETS (50+ for edge testing against fixture match_number=16)
+-- Using the fixture_id for FC Dynamo vs Police Youth
+INSERT INTO public.tickets (ticket_id, fixture_id, match_label, match_date, venue, phone, quantity, unit_price, total, status, redeemed_at, buyer_name) VALUES
+-- Normal paid tickets
+('DYN-16-A001', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0712345678', 1, 50, 50, 'paid', NULL, 'John Mutua'),
+('DYN-16-A002', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0723456789', 2, 50, 100, 'paid', NULL, 'Mary Wanjiku'),
+('DYN-16-A003', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0734567890', 3, 50, 150, 'paid', NULL, 'Peter Ochieng'),
+('DYN-16-A004', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0745678901', 1, 50, 50, 'paid', NULL, 'Sarah Akinyi'),
+('DYN-16-A005', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0756789012', 5, 50, 250, 'paid', NULL, 'James Kioko'),
+('DYN-16-A006', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0767890123', 1, 50, 50, 'paid', NULL, 'Grace Muthoni'),
+('DYN-16-A007', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0778901234', 2, 50, 100, 'paid', NULL, 'Dennis Kibet'),
+('DYN-16-A008', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0789012345', 1, 50, 50, 'paid', NULL, 'Alice Nyambura'),
+('DYN-16-A009', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0790123456', 4, 50, 200, 'paid', NULL, 'Patrick Mwangi'),
+('DYN-16-A010', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0701234567', 1, 50, 50, 'paid', NULL, 'Esther Wambui'),
+-- Bulk buyer (10 tickets max)
+('DYN-16-BULK1', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0711111111', 10, 50, 500, 'paid', NULL, 'Hassan Mohammed'),
+('DYN-16-BULK2', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0722222222', 8, 50, 400, 'paid', NULL, 'Januaris Mwendwa'),
+-- Already redeemed tickets (edge case for scanner)
+('DYN-16-USED01', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0733333333', 1, 50, 50, 'used', '2026-02-14 14:30:00+03', 'Kevin Otieno'),
+('DYN-16-USED02', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0744444444', 2, 50, 100, 'used', '2026-02-14 14:45:00+03', 'Jane Wangari'),
+('DYN-16-USED03', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0755555555', 1, 50, 50, 'used', '2026-02-14 15:00:00+03', 'Tom Odhiambo'),
+-- Cancelled tickets (edge case)
+('DYN-16-CAN01', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0766666666', 1, 50, 50, 'cancelled', NULL, 'Cancelled Buyer'),
+('DYN-16-CAN02', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0777777777', 3, 50, 150, 'cancelled', NULL, 'Another Cancel'),
+-- Various phone formats (edge testing)
+('DYN-16-PH01', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '+254712345678', 1, 50, 50, 'paid', NULL, 'Plus254 Format'),
+('DYN-16-PH02', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '254712345678', 1, 50, 50, 'paid', NULL, 'No Plus Format'),
+('DYN-16-PH03', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0100234567', 1, 50, 50, 'paid', NULL, 'Safaricom New'),
+-- More regular paid tickets for volume
+('DYN-16-B001', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0712000001', 1, 50, 50, 'paid', NULL, NULL),
+('DYN-16-B002', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0712000002', 2, 50, 100, 'paid', NULL, NULL),
+('DYN-16-B003', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0712000003', 1, 50, 50, 'paid', NULL, NULL),
+('DYN-16-B004', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0712000004', 3, 50, 150, 'paid', NULL, NULL),
+('DYN-16-B005', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0712000005', 1, 50, 50, 'paid', NULL, NULL),
+('DYN-16-B006', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0712000006', 2, 50, 100, 'paid', NULL, NULL),
+('DYN-16-B007', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0712000007', 1, 50, 50, 'paid', NULL, NULL),
+('DYN-16-B008', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0712000008', 4, 50, 200, 'paid', NULL, NULL),
+('DYN-16-B009', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0712000009', 1, 50, 50, 'paid', NULL, NULL),
+('DYN-16-B010', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0712000010', 2, 50, 100, 'paid', NULL, NULL),
+('DYN-16-B011', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0712000011', 1, 50, 50, 'paid', NULL, NULL),
+('DYN-16-B012', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0712000012', 1, 50, 50, 'paid', NULL, NULL),
+('DYN-16-B013', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0712000013', 5, 50, 250, 'paid', NULL, NULL),
+('DYN-16-B014', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0712000014', 1, 50, 50, 'paid', NULL, NULL),
+('DYN-16-B015', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0712000015', 2, 50, 100, 'paid', NULL, NULL),
+('DYN-16-B016', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0712000016', 1, 50, 50, 'paid', NULL, NULL),
+('DYN-16-B017', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0712000017', 1, 50, 50, 'paid', NULL, NULL),
+('DYN-16-B018', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0712000018', 3, 50, 150, 'paid', NULL, NULL),
+('DYN-16-B019', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0712000019', 1, 50, 50, 'paid', NULL, NULL),
+('DYN-16-B020', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0712000020', 2, 50, 100, 'paid', NULL, NULL),
+('DYN-16-B021', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0712000021', 1, 50, 50, 'paid', NULL, NULL),
+('DYN-16-B022', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0712000022', 1, 50, 50, 'paid', NULL, NULL),
+('DYN-16-B023', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0712000023', 4, 50, 200, 'paid', NULL, NULL),
+('DYN-16-B024', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0712000024', 1, 50, 50, 'paid', NULL, NULL),
+('DYN-16-B025', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0712000025', 2, 50, 100, 'paid', NULL, NULL),
+('DYN-16-B026', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0712000026', 1, 50, 50, 'paid', NULL, NULL),
+('DYN-16-B027', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0712000027', 1, 50, 50, 'paid', NULL, NULL),
+('DYN-16-B028', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0712000028', 6, 50, 300, 'paid', NULL, NULL),
+('DYN-16-B029', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0712000029', 1, 50, 50, 'paid', NULL, NULL),
+('DYN-16-B030', '83efd5e2-2e59-4dce-9794-9e756414e296', 'FC Dynamo vs Police Youth', '2026-02-14', 'Mkapa Stadium', '0712000030', 2, 50, 100, 'paid', NULL, NULL);

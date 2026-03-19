@@ -1,0 +1,51 @@
+{
+  "nav": {
+    "home": "Nyumbani",
+    "about": "Kuhusu",
+    "squad": "Kikosi",
+    "fixtures": "Mechi na Matokeo",
+    "tickets": "Tiketi",
+    "news": "Habari",
+    "gallery": "Picha",
+    "shop": "Duka",
+    "predictions": "Tabiri",
+    "live": "Moja kwa Moja",
+    "membership": "Jiunge",
+    "support": "Tusaidie",
+    "forum": "Jukwaa",
+    "fans": "Mashabiki"
+  },
+  "hero": {
+    "search": "Tafuta FC Dynamo..."
+  },
+  "home": {
+    "standings": "Msimamo Zone B",
+    "fullTable": "Jedwali Kamili",
+    "keyPlayers": "Wachezaji Wakuu",
+    "fullSquad": "Kikosi Kamili",
+    "galleryHighlights": "Picha Bora",
+    "viewAll": "Tazama Zote",
+    "moreThanClub": "Zaidi ya Klabu",
+    "moreThanClubDesc": "Mizizi yetu iko Kitui County. Kujenga mabingwa kupitia maendeleo ya vijana, ushiriki wa jamii, na bidii ya mafanikio.",
+    "communityFirst": "Jamii Kwanza",
+    "winningMentality": "Akili ya Ushindi",
+    "youthDev": "Maendeleo ya Vijana",
+    "learnMore": "Jifunze Zaidi Kutuhusu",
+    "fanForum": "Jukwaa la Mashabiki Linakuja!",
+    "fanForumDesc": "Wasiliana na wachezaji, makocha, na mashabiki wenzako. Kura, maoni, utabiri — uzoefu wa mchezaji wa 12!",
+    "joinFamily": "Jiunge na Familia ya Dynamo",
+    "motm": "Bingwa wa Mechi",
+    "vote": "Piga Kura",
+    "voted": "Umepiga Kura!",
+    "votes": "kura",
+    "pollClosed": "Kura Imefungwa",
+    "socialFeed": "Mitandao ya Kijamii"
+  },
+  "footer": {
+    "rights": "Haki zote zimehifadhiwa"
+  },
+  "lang": {
+    "en": "English",
+    "sw": "Kiswahili"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "squad": "Squad",
+    "fixtures": "Fixtures & Results",
+    "tickets": "Tickets",
+    "news": "News",
+    "gallery": "Gallery",
+    "shop": "Shop",
+    "predictions": "Predict",
+    "live": "Live",
+    "membership": "Join",
+    "support": "Support",
+    "forum": "Forum",
+    "fans": "Fans"
+  },
+  "hero": {
+    "search": "Search Dynamo Faithful..."
+  },
+  "home": {
+    "standings": "Zone B Standings",
+    "fullTable": "Full Table",
+    "keyPlayers": "Key Players",
+    "fullSquad": "Full Squad",
+    "galleryHighlights": "Fan Gallery",
+    "viewAll": "View All",
+    "moreThanClub": "We Are the 12th Man",
+    "moreThanClubDesc": "A community of passionate fans, united by our love for FC Dynamo Kitui. We cheer, we predict, we celebrate — together. This is our fan family.",
+    "communityFirst": "Community First",
+    "winningMentality": "Fan Pride",
+    "youthDev": "Growing Together",
+    "learnMore": "Learn More About Us",
+    "fanForum": "Fan Forum",
+    "fanForumDesc": "Interact with fellow fans. Polls, comments, match predictions — the ultimate 12th man experience!",
+    "joinFamily": "Join the Faithful",
+    "motm": "Man of the Match",
+    "vote": "Vote",
+    "voted": "Voted!",
+    "votes": "votes",
+    "pollClosed": "Poll Closed",
+    "socialFeed": "Fan Feed"
+  },
+  "footer": {
+    "rights": "All rights reserved"
+  },
+  "lang": {
+    "en": "English",
+    "sw": "Kiswahili"
+  }
+}
